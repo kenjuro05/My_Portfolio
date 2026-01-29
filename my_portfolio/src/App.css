@@ -26,7 +26,7 @@ body {
 
 /* HERO */
 .hero {
-  padding: 100px 60px;
+  padding: 100px 60px 50px 60px;
   text-align: center;
 }
 
@@ -90,4 +90,41 @@ body {
   text-align: center;
   padding: 30px;
   background: #020617;
+}
+
+/* EXPERIENCE */
+.experience {
+  padding: 40px 80px 60px 80px;
+}
+
+.experience-grid {
+  margin-top: 40px;
+  display: grid;
+  gap: 30px;
+}
+
+.experience-card {
+  background: #020617;
+  padding: 30px;
+  border-radius: 16px;
+}
+
+.duration {
+  color: #38bdf8;
+  margin: 10px 0;
+  font-size: 0.9rem;
+}
+
+.tech-stack {
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tech-stack span {
+  background: #1e293b;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
 }
